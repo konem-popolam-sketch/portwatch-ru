@@ -4,7 +4,9 @@ name: Sync Russian site
 # Runs on GitHub's servers, so it keeps working while the maintainer's PC is off.
 on:
   schedule:
-    - cron: '7 * * * *' # every hour at :07 UTC, a few minutes after the upstream scout at :17
+    # The upstream scout refreshes its data at :17 every 3 hours (00:17, 03:17, 06:17 UTC…).
+    # This runs 30 minutes later, on the same 3-hour marks, so it always picks up a finished run.
+    - cron: '47 */3 * * *'
   workflow_dispatch: {}
   push:
     branches: [main]
