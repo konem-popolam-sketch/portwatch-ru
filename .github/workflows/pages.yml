@@ -1,10 +1,9 @@
 name: Deploy site
 
-# Publishes the Russian translation to GitHub Pages on every push to main (including the hourly
-# sync commits). Never touches the original project's Cloudflare mirror or IndexNow pings.
+# Builds and publishes the Russian translation to GitHub Pages. Called by the sync workflow after it
+# commits fresh data, and runnable by hand. There is no push trigger on purpose: a push made with the
+# built-in GITHUB_TOKEN doesn't start workflows anyway, and the only writer here is the sync job.
 on:
-  push:
-    branches: [main]
   workflow_dispatch: {}
   workflow_call: {}
 
@@ -22,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.deployment_retry2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -54,5 +53,25 @@ jobs:
         with:
           path: _site
 
+      # GitHub's artifact service sometimes can't see the just-uploaded site yet ("No artifacts named
+      # github-pages"). Retry twice before failing, as the original project does.
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before retrying the deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before the last deploy attempt
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'
+        run: sleep 90
+
+      - id: deployment_retry2
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'
         uses: actions/deploy-pages@v4
