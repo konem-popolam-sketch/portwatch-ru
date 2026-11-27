@@ -1,0 +1,57 @@
+name: Deploy site
+
+# Publishes the Russian translation to GitHub Pages on every push to main (including the hourly
+# sync commits). Never touches the original project's Cloudflare mirror or IndexNow pings.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Collect site files
+        run: |
+          mkdir -p _site
+          cp -r index.html assets data _site/
+          touch _site/.nojekyll
+
+      - name: Build article pages, news archive, RSS feed and sitemap
+        run: node scripts/build-site.mjs _site
+
+      # Pages lets browsers reuse files for 10 minutes, so give every CSS/JS URL this commit as a
+      # version, making each deploy load as one consistent set of files.
+      - name: Stamp asset versions
+        run: |
+          v="${GITHUB_SHA::8}"
+          find _site -name '*.html' -exec sed -i -E "s#(assets/(css|js)/[A-Za-z0-9_-]+\.(css|js))([\"'])#\1?v=$v\4#g" {} +
+          sed -i -E "s#(from '\./[A-Za-z0-9_-]+\.js)'#\1?v=$v'#g" _site/assets/js/*.js
+          echo "Stamped ?v=$v into $(grep -rl "?v=$v" _site | wc -l) files"
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

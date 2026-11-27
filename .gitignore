@@ -1,0 +1,11 @@
+node_modules/
+_site/
+.claude/settings.local.json
+.env.local
+.env
+HANDOFF.md
+indexnow.json
+.chan/
+
+data/i18n-status.json
+tools/sync-log.txt
