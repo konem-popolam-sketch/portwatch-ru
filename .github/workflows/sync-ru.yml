@@ -37,6 +37,8 @@ jobs:
       - name: Pull upstream data, translate, rebuild the news pages
         run: node tools/sync-upstream.mjs --auto
 
+      # A push made with the built-in GITHUB_TOKEN doesn't start other workflows, so the deploy is
+      # called explicitly below instead of relying on the push trigger in pages.yml.
       - name: Commit what changed
         run: |
           git config user.name "portwatch-ru[bot]"
@@ -49,3 +51,11 @@ jobs:
           git commit -m "sync: $(date -u '+%F %H:%M') UTC"
           git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
           git push
+
+  deploy:
+    needs: sync
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
