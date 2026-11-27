@@ -9,7 +9,10 @@ name: Sync Russian site
 # deploying anything. Actions minutes are free for public repositories.
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    # GitHub's minimum for scheduled workflows is 5 minutes. Each run first compares the original's
+    # data timestamp and exits in a second when nothing changed, so this stays close to real time
+    # without rebuilding the site 288 times a day.
+    - cron: '*/5 * * * *'
   workflow_dispatch: {}
   push:
     branches: [main]

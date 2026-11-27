@@ -180,6 +180,22 @@ const startedAt = new Date().toISOString();
 const upstreamTracker = await getJson('data/tracker.json');
 const upstreamPinned = await getJson('data/pinned.json').catch(() => null);
 
+// Fast path for the every-5-minutes schedule: if the original hasn't touched its data since the last
+// run, stop here in a second instead of translating and rebuilding the whole site.
+const force = process.argv.includes('--force');
+if (!force && !dryRun) {
+  let localTracker = null;
+  let localPinned = null;
+  try { localTracker = JSON.parse(await readFile('data/tracker.json', 'utf8')); } catch { /* first run */ }
+  try { localPinned = JSON.parse(await readFile('data/pinned.json', 'utf8')); } catch { /* none yet */ }
+  const sameTracker = localTracker && localTracker.updated === upstreamTracker.updated;
+  const samePinned = !upstreamPinned || (localPinned && localPinned.updated === upstreamPinned.updated);
+  if (sameTracker && samePinned) {
+    console.log(JSON.stringify({ unchanged: true, upstreamUpdated: upstreamTracker.updated }, null, 2));
+    process.exit(0);
+  }
+}
+
 if (autoTranslate) {
   const unknown = collectUnknown(upstreamTracker);
   if (upstreamPinned) collectUnknown(upstreamPinned, '', '', unknown);
