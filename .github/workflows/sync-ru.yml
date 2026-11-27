@@ -2,11 +2,14 @@ name: Sync Russian site
 
 # Pulls the original PortWatch VI data, translates anything new into Russian and publishes the result.
 # Runs on GitHub's servers, so it keeps working while the maintainer's PC is off.
+#
+# The upstream scout runs at :17 every 3 hours and needs a few minutes to finish its sweep, so this
+# checks every 10 minutes instead of guessing the exact minute: whenever the original commits, the
+# Russian site catches up within 10 minutes (usually 3-7), and most runs end in "no changes" without
+# deploying anything. Actions minutes are free for public repositories.
 on:
   schedule:
-    # The upstream scout refreshes its data at :17 every 3 hours (00:17, 03:17, 06:17 UTC…).
-    # This runs 30 minutes later, on the same 3-hour marks, so it always picks up a finished run.
-    - cron: '47 */3 * * *'
+    - cron: '*/10 * * * *'
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -27,6 +30,8 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      changed: ${{ steps.publish.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
 
@@ -40,20 +45,24 @@ jobs:
       # A push made with the built-in GITHUB_TOKEN doesn't start other workflows, so the deploy is
       # called explicitly below instead of relying on the push trigger in pages.yml.
       - name: Commit what changed
+        id: publish
         run: |
           git config user.name "portwatch-ru[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/tracker.json data/pinned.json data/i18n-pending.json tools/i18n-memory.json news sitemap.xml
           if git diff --cached --quiet; then
             echo "No changes upstream."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git commit -m "sync: $(date -u '+%F %H:%M') UTC"
           git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
 
   deploy:
     needs: sync
+    if: needs.sync.outputs.changed == 'true'
     permissions:
       contents: read
       pages: write
