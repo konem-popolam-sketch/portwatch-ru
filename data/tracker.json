@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:57:47.941Z",
+  "updated": "2026-11-29T01:27:21.391Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -899,7 +899,7 @@
         "victory-gta6"
       ],
       "stats": {
-        "stars": 581,
+        "stars": 583,
         "forks": 133,
         "openIssues": 28,
         "createdAt": "2026-11-24T22:58:04Z",
@@ -956,11 +956,11 @@
       ],
       "verification": "portwatch",
       "stats": {
-        "stars": 6679,
-        "forks": 2201,
-        "openIssues": 894,
+        "stars": 7006,
+        "forks": 2287,
+        "openIssues": 1127,
         "createdAt": "2026-11-25T23:35:29Z",
-        "pushedAt": "2026-11-28T21:34:59Z",
+        "pushedAt": "2026-11-29T01:19:18Z",
         "archived": false,
         "missing": false,
         "commits7d": 100,
@@ -969,8 +969,8 @@
       "assessedAt": "2026-11-27",
       "assessedBy": "manual",
       "claims": [],
-      "readmeSha": "60e11902b5cae4ef35c1926f2f62ebb398c9f574dcb8dfc935a314b53e168638",
-      "readmeChangedAt": "2026-11-28"
+      "readmeSha": "14833689710ea8fc5ba0200483045cd0240af00c21b61f03385642630555f176",
+      "readmeChangedAt": "2026-11-29"
     },
     {
       "id": "belobug",
@@ -1071,9 +1071,9 @@
       },
       "verification": "portwatch",
       "stats": {
-        "stars": 1571,
-        "forks": 220,
-        "openIssues": 188,
+        "stars": 1579,
+        "forks": 223,
+        "openIssues": 191,
         "createdAt": "2026-11-25T12:14:33Z",
         "pushedAt": "2026-11-27T19:44:12Z",
         "archived": false,
@@ -1184,7 +1184,7 @@
       "verification": "self-reported",
       "stats": {
         "stars": 249,
-        "forks": 56,
+        "forks": 57,
         "openIssues": 89,
         "createdAt": "2026-11-24T10:05:17Z",
         "pushedAt": "2026-11-27T10:40:21Z",
@@ -1566,9 +1566,9 @@
         "fxceless/victory-gta6"
       ],
       "stats": {
-        "stars": 3381,
+        "stars": 3385,
         "forks": 1011,
-        "openIssues": 1236,
+        "openIssues": 1234,
         "createdAt": "2026-11-24T18:02:37Z",
         "pushedAt": "2026-11-28T13:25:51Z",
         "archived": false,
@@ -1617,9 +1617,9 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 14143,
-        "forks": 2509,
-        "openIssues": 2385,
+        "stars": 14176,
+        "forks": 2524,
+        "openIssues": 2399,
         "createdAt": "2026-11-23T21:47:25Z",
         "pushedAt": "2026-11-25T23:27:48Z",
         "commits7d": 100,
@@ -1675,7 +1675,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1846,
+        "stars": 1847,
         "forks": 123,
         "openIssues": 53,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -1733,11 +1733,11 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 8801,
-        "forks": 1226,
-        "openIssues": 1984,
+        "stars": 8810,
+        "forks": 1229,
+        "openIssues": 1998,
         "createdAt": "2026-11-20T20:03:21Z",
-        "pushedAt": "2026-11-28T21:14:23Z",
+        "pushedAt": "2026-11-29T01:26:12Z",
         "commits7d": 100,
         "archived": false,
         "missing": false,
@@ -1745,9 +1745,9 @@
       },
       "assessedAt": "2026-11-24",
       "assessedBy": "claude",
-      "readmeSha": "2c047e8315c3140366f1c7aa192d0f96ebfcb9a96a1b09e1e7c3f403445d7db0",
+      "readmeSha": "27f00dc592472e1ff53e197ae5667d7497ca47272192f7da172cdab6cb68ba75",
       "claims": [],
-      "readmeChangedAt": "2026-11-28"
+      "readmeChangedAt": "2026-11-29"
     },
     {
       "id": "scarlettx",
@@ -1847,9 +1847,9 @@
       "stats": {
         "stars": 405,
         "forks": 57,
-        "openIssues": 33,
+        "openIssues": 46,
         "createdAt": "2026-11-21T12:07:28Z",
-        "pushedAt": "2026-11-28T17:12:16Z",
+        "pushedAt": "2026-11-29T01:17:44Z",
         "commits7d": 100,
         "archived": false,
         "missing": false
@@ -2090,7 +2090,7 @@
         "openIssues": 2,
         "createdAt": "2026-11-20T23:54:18Z",
         "pushedAt": "2026-11-24T00:30:36Z",
-        "commits7d": 30,
+        "commits7d": 28,
         "archived": false,
         "missing": false
       },
@@ -2144,11 +2144,11 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 2058,
-        "forks": 247,
-        "openIssues": 253,
+        "stars": 2057,
+        "forks": 248,
+        "openIssues": 273,
         "createdAt": "2026-11-20T17:43:52Z",
-        "pushedAt": "2026-11-28T21:57:42Z",
+        "pushedAt": "2026-11-29T00:33:24Z",
         "commits7d": 100,
         "archived": false,
         "missing": false
@@ -2201,8 +2201,8 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 564,
-        "forks": 107,
+        "stars": 567,
+        "forks": 108,
         "openIssues": 115,
         "createdAt": "2026-11-21T00:18:13Z",
         "pushedAt": "2026-11-28T20:55:11Z",
@@ -2315,11 +2315,11 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 237,
+        "stars": 242,
         "forks": 15,
         "openIssues": 12,
         "createdAt": "2026-11-20T00:25:27Z",
-        "pushedAt": "2026-11-28T21:46:34Z",
+        "pushedAt": "2026-11-29T01:24:18Z",
         "commits7d": 100,
         "archived": false,
         "missing": false
@@ -2327,8 +2327,8 @@
       "assessedAt": "2026-11-25",
       "assessedBy": "claude",
       "claims": [],
-      "readmeSha": "f7041d532bb45a913b8ec3c94d853bedcdfec2ae8ea097a3968ad69ff9189013",
-      "readmeChangedAt": "2026-11-26"
+      "readmeSha": "2549203b3836f504c95cf8d3fb893226d65a88098b57f5fa7a3ed498b15f583a",
+      "readmeChangedAt": "2026-11-29"
     },
     {
       "id": "gtavi-recomp",
@@ -2425,7 +2425,7 @@
         "openIssues": 0,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2026-11-25T06:43:07Z",
-        "commits7d": 13,
+        "commits7d": 7,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -2686,7 +2686,7 @@
         "openIssues": 14,
         "createdAt": "2026-11-21T21:05:28Z",
         "pushedAt": "2026-11-25T06:00:33Z",
-        "commits7d": 100,
+        "commits7d": 71,
         "archived": false,
         "missing": false
       },
@@ -2739,9 +2739,9 @@
       "stats": {
         "stars": 17,
         "forks": 1,
-        "openIssues": 4,
+        "openIssues": 5,
         "createdAt": "2026-11-22T07:31:37Z",
-        "pushedAt": "2026-11-23T22:48:15Z",
+        "pushedAt": "2026-11-29T01:22:54Z",
         "commits7d": 51,
         "archived": false,
         "missing": false,
@@ -3341,7 +3341,7 @@
       "desc": "Консольная утилита и десктопное приложение: экспорт 3D-моделей в glTF, текстур и данных карты из вашей копии игры.",
       "stats": {
         "stars": 134,
-        "pushedAt": "2026-11-28T17:41:36Z"
+        "pushedAt": "2026-11-29T00:50:02Z"
       }
     },
     {
@@ -3350,7 +3350,7 @@
       "kind": "Просмотрщик архивов",
       "desc": "Быстрый просмотрщик архивов RPF9 на Rust со встроенным плеером Bink2 и декодером звука ADAT Opus.",
       "stats": {
-        "stars": 114,
+        "stars": 115,
         "pushedAt": "2026-11-25T09:49:54Z"
       }
     },
@@ -3360,7 +3360,7 @@
       "kind": "Просмотрщик архивов",
       "desc": "Просмотрщик RPF для Windows с предпросмотром моделей, текстур, звука и видео. Декодеры использовались в Leonida.",
       "stats": {
-        "stars": 113,
+        "stars": 115,
         "pushedAt": "2026-11-24T07:58:59Z"
       }
     },
@@ -3410,7 +3410,7 @@
       "kind": "Подборка ссылок",
       "desc": "Постоянно обновляемый список open-source инструментов реверс-инжиниринга и слоёв совместимости для GTA VI.",
       "stats": {
-        "stars": 869,
+        "stars": 877,
         "pushedAt": "2026-11-28T17:59:19Z"
       }
     },
@@ -3522,7 +3522,7 @@
       "desc": "Инструментарий RPF9 на Rust: инспекция, распаковка и перепаковка архивов с использованием ключей из вашей копии.",
       "stats": {
         "stars": 11,
-        "pushedAt": "2026-11-28T21:30:13Z"
+        "pushedAt": "2026-11-28T23:10:16Z"
       }
     },
     {
@@ -3857,6 +3857,31 @@
       "signals": [
         "Python",
         "11 technical terms",
+        "status table",
+        "tests",
+        "100+ commits/7d"
+      ],
+      "kind": "effort",
+      "status": "new"
+    },
+    {
+      "repo": "openragee/openrage",
+      "name": "openrage",
+      "description": "Кроссплатформенное приложение и интерфейс OpenRage для GTA VI, GTA V, GTA V Enhanced, RDR 2",
+      "language": "Rust",
+      "stars": 13,
+      "createdAt": "2026-11-23T00:25:30Z",
+      "pushedAt": "2026-11-29T01:07:07Z",
+      "defaultBranch": "main",
+      "sources": [
+        "GitHub search"
+      ],
+      "links": [],
+      "foundAt": "2026-11-29T01:27:21.391Z",
+      "substance": 98,
+      "signals": [
+        "Rust",
+        "10 technical terms",
         "status table",
         "tests",
         "100+ commits/7d"
@@ -4255,30 +4280,6 @@
       ],
       "kind": "effort",
       "status": "new"
-    },
-    {
-      "repo": "ProjectLeonida/mandy",
-      "name": "mandy",
-      "description": "Продолжение Leonida — интерфейса портирования GTA VI с Xbox на ПК",
-      "language": "Python",
-      "stars": 2642,
-      "createdAt": "2026-11-23T23:54:39Z",
-      "pushedAt": "2026-11-27T21:42:07Z",
-      "defaultBranch": "main",
-      "sources": [
-        "GitHub search"
-      ],
-      "links": [],
-      "foundAt": "2026-11-27T22:08:55.566Z",
-      "substance": 91,
-      "signals": [
-        "Python",
-        "24 technical terms",
-        "status table",
-        "100+ commits/7d"
-      ],
-      "kind": "effort",
-      "status": "new"
     }
   ],
   "flagged": [
@@ -4318,7 +4319,7 @@
       "id": "auto-clone-networks",
       "pattern": "Networks of cloned repos",
       "label": "",
-      "count": 33,
+      "count": 34,
       "reason": "Приманки-установщики и перезаливы с одинаковыми названиями или описаниями в нескольких репозиториях. Автоматически помечаются скаутом.",
       "members": [
         "FREE-GTA6-LOADING/.github",
@@ -4353,14 +4354,15 @@
         "MikePfunk28/xcl",
         "tolgagazii/victory-fork",
         "kensou/ScarlettPort",
-        "marrowthescientist/ScarlettPort"
+        "marrowthescientist/ScarlettPort",
+        "XaviFortes/VIctory-RDNA"
       ]
     },
     {
       "id": "copies",
       "pattern": "Re-uploads of tracked projects under other accounts",
       "label": "",
-      "count": 118,
+      "count": 119,
       "reason": "Копии могут быть незаметно изменены и содержать вредоносное ПО. Используйте только оригинальные репозитории из гонки выше.",
       "members": [
         "FaelSemW/RafaVI",
@@ -4480,7 +4482,8 @@
         "claude-GTA6/VIctory-GTA6",
         "estevaoaraujo/PortWatch_GTA6",
         "Coolaid003/xcl",
-        "Howie654321/xcl-private"
+        "Howie654321/xcl-private",
+        "moraza/GTA6-recomp"
       ]
     },
     {
@@ -5835,13 +5838,6 @@
       "pushedAt": "2026-11-22T08:57:43Z"
     },
     {
-      "repo": "imdevesh21/devesh-gta6-portfolio",
-      "reason": "thin (substance 13)",
-      "auto": true,
-      "seenAt": "2026-11-22",
-      "pushedAt": "2026-11-22T07:48:05Z"
-    },
-    {
       "repo": "gitlab.com/mytcyxy/huxishengtaiyuantaiwan1",
       "reason": "no real README",
       "auto": true,
@@ -5884,13 +5880,6 @@
       "pushedAt": "2026-11-22T12:36:32Z"
     },
     {
-      "repo": "Polrtr/gta6portpc-mobile",
-      "reason": "thin (substance 20)",
-      "auto": true,
-      "seenAt": "2026-11-22",
-      "pushedAt": "2026-11-22T11:50:20Z"
-    },
-    {
       "repo": "Johnleys1/gta6-01-v5",
       "reason": "off-topic (original fan game, not a port)",
       "auto": true,
@@ -5898,25 +5887,11 @@
       "pushedAt": "2026-11-22T11:33:38Z"
     },
     {
-      "repo": "SentinelInteractive/SentinelVI",
-      "reason": "no real README",
-      "auto": true,
-      "seenAt": "2026-11-22",
-      "pushedAt": "2026-11-22T13:08:12Z"
-    },
-    {
       "repo": "MythosOfs/Orchid",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-11-22",
       "pushedAt": "2026-11-22T07:33:02Z"
-    },
-    {
-      "repo": "BSXbox/BSXbox",
-      "reason": "thin (substance 23)",
-      "auto": true,
-      "seenAt": "2026-11-22",
-      "pushedAt": "2026-11-22T15:01:16Z"
     },
     {
       "repo": "Masriah091/bahia-roja",
@@ -8737,411 +8712,451 @@
       "pushedAt": "2026-11-28T11:40:34Z"
     },
     {
+      "repo": "BSXbox/BSXbox",
+      "reason": "thin (substance 28)",
+      "auto": true,
+      "seenAt": "2026-11-29",
+      "pushedAt": "2026-11-23T17:57:40Z"
+    },
+    {
+      "repo": "imdevesh21/devesh-gta6-portfolio",
+      "reason": "thin (substance 33)",
+      "auto": true,
+      "seenAt": "2026-11-29",
+      "pushedAt": "2026-11-26T09:29:35Z"
+    },
+    {
+      "repo": "Polrtr/gta6portpc-mobile",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-11-29",
+      "pushedAt": "2026-11-24T06:37:33Z"
+    },
+    {
+      "repo": "moraza/GTA6-recomp",
+      "reason": "copy of Marvisak/VIctory (100% same README)",
+      "seenAt": "2026-11-29"
+    },
+    {
+      "repo": "FrozenGuy7/VIctory-RAZDA-NV",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-11-29",
+      "pushedAt": "2026-11-28T23:28:27Z"
+    },
+    {
+      "repo": "HSgod/ps5-fpsunlocker-gta6",
+      "reason": "thin (substance 21)",
+      "auto": true,
+      "seenAt": "2026-11-29",
+      "pushedAt": "2026-11-28T16:52:04Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
-      "seenAt": "2026-11-28",
+      "seenAt": "2026-11-29",
       "pushedAt": "2026-11-25T08:54:44Z"
     }
   ],
   "changes": [
     {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил Dathinel/victory-4gb (возможный проект, содержательность 65)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил whoalin1/victory-altracing (возможный проект, содержательность 88)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил POMXARK/bcpack-gpu-hlsl (возможный проект, содержательность 83)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил Proudnoob4/victory-perf (возможный проект, содержательность 88)."
-    },
-    {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил 2becomeone/ScarlettBridge (возможный проект, содержательность 40)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил randomkidmakesthis/foxvic-scarlett (возможный проект, содержательность 71)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил zsy-miao/rebox (возможный проект, содержательность 83)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил zsy-miao/ScarlettVI (возможный проект, содержательность 77)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил Ryanabcraft/scarlett-victory-bench (возможный проект, содержательность 68)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
-      "text": "Скаут обнаружил thementorswtor/PROJECT_ALPHA (возможный проект, содержательность 77)."
+      "text": "Скаут обнаружил saltdam36/VIctibard (возможный проект, содержательность 90)."
     },
     {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил zortos293/XSEmu (возможный проект, содержательность 90)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил LeonardoS11/Vitoria-BBH (возможный проект, содержательность 65)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил Lkxex/LucVIa (возможный проект, содержательность 90)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил ExCorvus/whibwhi-own (возможный проект, содержательность 83)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил isaac-btw/AmericasLauncher (возможный проект, содержательность 70)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил saltdam36/VIctibard (возможный проект, содержательность 71)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил wizard369op/WizardAlpha (возможный проект, содержательность 64)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил Hardrocksnail/Project-Vice (возможный проект, содержательность 49)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил didgori-1121/VIctory-Lite (возможный проект, содержательность 62)."
-    },
-    {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил ReZOnGithub/VIctory-lap (возможный проект, содержательность 91)."
     },
     {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил vsajjadx/VI (возможный проект, содержательность 56)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил Joshua-Lake01/victory-perf (возможный проект, содержательность 46)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил zexulz/zexulz-port (возможный проект, содержательность 71)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил K66773/KPort (возможный проект, содержательность 65)."
-    },
-    {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил KyleS98/VIctory-Neo (возможный проект, содержательность 68)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
-      "text": "Скаут обнаружил atomicnuke373-stack/Coastline-Emulator (возможный проект, содержательность 55)."
+      "text": "Скаут обнаружил LeonardoS11/Vitoria-BBH (возможный проект, содержательность 65)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил thementorswtor/PROJECT_ALPHA (возможный проект, содержательность 91)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил ExCorvus/whibwhi-own (возможный проект, содержательность 83)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил atomicnuke373-stack/Coastline-Emulator (возможный проект, содержательность 57)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил zortos293/XSEmu (возможный проект, содержательность 90)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил Lkxex/LucVIa (возможный проект, содержательность 90)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил isaac-btw/AmericasLauncher (возможный проект, содержательность 70)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил wizard369op/WizardAlpha (возможный проект, содержательность 64)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил Hardrocksnail/Project-Vice (возможный проект, содержательность 49)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил didgori-1121/VIctory-Lite (возможный проект, содержательность 62)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил vsajjadx/VI (возможный проект, содержательность 56)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил Joshua-Lake01/victory-perf (возможный проект, содержательность 46)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил zexulz/zexulz-port (возможный проект, содержательность 71)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил K66773/KPort (возможный проект, содержательность 65)."
+    },
+    {
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил Bebrik229/VIctory-NVIDIA-Hybrid (возможный проект, содержательность 83)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил ToLIManl/VIctory-Hydra (возможный проект, содержательность 71)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил LakshanSivakumar/Native-Victory-macOS (возможный проект, содержательность 88)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил andresgonzalezvaldivia-ui/Hyper30X (возможный проект, содержательность 74)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил Vaximous/Victory-Blueyes (возможный проект, содержательность 68)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил mavis140/mavis-9070xt (возможный проект, содержательность 71)."
     },
     {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил kalinizer/victory-polaris (возможный проект, содержательность 70)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил real69xaros/victory-lowend-guide (инструмент, содержательность 62)."
-    },
-    {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил aashiqkhan9568-ctrl/project-leonida-gta-vi-port (возможный проект, содержательность 67)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил real69xaros/victory-lowend-guide (инструмент, содержательность 62)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил arafanh1/VIctory-Radeon-Lab (возможный проект, содержательность 53)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил kalinizer/victory-polaris (возможный проект, содержательность 70)."
+    },
+    {
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил Lumice/victory-linux (возможный проект, содержательность 74)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил rikoby1/RikoOs (возможный проект, содержательность 49)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил Dremaus/gta6-xcl (возможный проект, содержательность 62)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил itkomarov/dirtemu (возможный проект, содержательность 79)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил kontaktjakubjagiello/orionpc (возможный проект, содержательность 53)."
     },
     {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил arafanh1/VIctory-Radeon-Lab (возможный проект, содержательность 52)."
-    },
-    {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил Leandroazc/Azc-Low-End (возможный проект, содержательность 71)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил GreyNadeOfficial/TitanLeo (возможный проект, содержательность 91)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил thaqifT/Frutiger2 (возможный проект, содержательность 73)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил Vladotas/vilux (возможный проект, содержательность 56)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил imsud0/Sud0-VI (возможный проект, содержательность 62)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил migtrace/VIBellic (возможный проект, содержательность 53)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил tsuremen2/MandyMenu (возможный проект, содержательность 41)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил Snatukins/victory-render-lab (возможный проект, содержательность 79)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил paryzius/ttpf-viewer (инструмент, содержательность 55)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил lukinhasnojento/gta6-port-knowledge (возможный проект, содержательность 61)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил Hussein044/GTA-6-PC-Port- (возможный проект, содержательность 48)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил FijshH/Veyra-macOS (инструмент, содержательность 48)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил Pedeoca/XB6-Recomp (возможный проект, содержательность 46)."
+    },
+    {
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил gustavsi/X2Linux (возможный проект, содержательность 78)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил HyperExtendedReality/strata (возможный проект, содержательность 90)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил HXCK3D-off/xbox-gdk-android (возможный проект, содержательность 88)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил n-romanovich/NVIctory (возможный проект, содержательность 90)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил all3n1k/VIctory-RTX3090 (возможный проект, содержательность 83)."
     },
     {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил KevinPratap/ApexVI (возможный проект, содержательность 83)."
-    },
-    {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил PlayGreg6Web/playGreg6web (возможный проект, содержательность 77)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил ajcorrea/Victory-NVIDIA (возможный проект, содержательность 90)."
     },
     {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил perseval-BLR/VIceport (возможный проект, содержательность 63)."
-    },
-    {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил JuePort/JueVI (возможный проект, содержательность 91)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил KevinPratap/ApexVI (возможный проект, содержательность 83)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил viper-community/viper (возможный проект, содержательность 69)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил perseval-BLR/VIceport (возможный проект, содержательность 63)."
+    },
+    {
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил MRSEEO/VIctory-Intel-Arc (возможный проект, содержательность 78)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил kotone-catto/VIctory-Intel-Arc (возможный проект, содержательность 68)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил afredas/Slys (возможный проект, содержательность 91)."
     },
     {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил ExCorvus/whibwhi-linux (возможный проект, содержательность 83)."
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "new",
-      "text": "Скаут обнаружил Coolaid003/XSEmu (возможный проект, содержательность 90)."
-    },
-    {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил MarshallStunt/xbox-macos-layer (возможный проект, содержательность 64)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил RedLightDOWN/VIvidia (возможный проект, содержательность 82)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
-      "text": "Скаут обнаружил PL-VIP/sureVI (возможный проект, содержательность 77)."
+      "text": "Скаут обнаружил PL-VIP/sureVI (возможный проект, содержательность 84)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил nebb31/ProjectNeptuneVI (возможный проект, содержательность 73)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил igvcc/lucias-project (возможный проект, содержательность 49)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил openragee/openrage (возможный проект, содержательность 98)."
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил SentinelInteractive/SentinelVI (инструмент, содержательность 41)."
+    },
+    {
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил rpfexplorer/ViceViewerVI (возможный проект, содержательность 43)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил DoubleGhosty/cool_fox (возможный проект, содержательность 90)."
+    },
+    {
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил Slaktarn700/SlaktarnVI (возможный проект, содержательность 60)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Ahmet-Dedeler/SixNG (содержательность 52)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Ahmet-Dedeler/GTA6-Asset-Info (содержательность 44)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering (содержательность 52)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Скаут обнаружил gitlab.com/Xbygone/victory-bygone-deletion_scheduled-89606450 (содержательность 44)."
+    },
+    {
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Ahmet-Dedeler/OpenScarlett (содержательность 39)."
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Ahmet-Dedeler/Percy6Stars (содержательность 44)."
     }
@@ -9210,6 +9225,14 @@
       "top3": 90.3,
       "furthest": "playable",
       "tracked": 45
+    },
+    {
+      "date": "2026-11-29",
+      "leader": 91.3,
+      "leaderId": "belobug",
+      "top3": 90.3,
+      "furthest": "playable",
+      "tracked": 45
     }
   ],
   "scout": {
@@ -9251,24 +9274,38 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-11-28T21:57:47.941Z",
-    "lastSummary": "29 refreshed, 3 READMEs changed, 84 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-11-28T21:57:47.941Z",
+    "lastRun": "2026-11-29T01:27:21.391Z",
+    "lastSummary": "29 refreshed, 3 READMEs changed, 87 new candidates, 2 flagged.",
+    "lastDmcaCheck": "2026-11-29T01:27:21.391Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
     {
-      "title": "Take-Two обслуживает 3007 удалений GitHub, поскольку три аналитика поднимают цели GTA VI",
-      "outlet": "ad-hoc-news.de",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVkFsYnRtamVKeEgyRVBzT2F5UmdVRTNNUEZySllsLUcwTTQ4aTQ0VlVtZXRWX25OU1oyVjE4bl9VcFVzNkQ2dTZ6WFRROTdVNm9sVTVKb2hRakpsLVlIbEJ2cDlKelRRVzZLS1R1eVUtRHBHQUpXendhQUZfamZpeGxIaWdtXzJFbzZQeGNEaUFjakwtZkZaUVhYekNfRjJYY2NCZzBqc2t1Vlp3MGcxbTkyZHEyU2ZiWjExUWlBWWdlVHBQUkg1YmVIYXNRSGNrcmU0SUVKWUhaX0IxUXFxS21R?oc=5",
-      "date": "2026-11-28T20:12:38.000Z",
+      "title": "Take-Two удалила 3007 репозиториев GitHub, связанных с утечкой порта GTA VI для ПК",
+      "outlet": "Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hdEl1cFRTSkF4LVZTUWxmRlR1eE9sMVoxQlBUclJlUTRLTlBWeVBMUXNjdDRaeE4yWDZCRFZEZW5tUS1JTzh2WjhMZnBScXdxcWFJb003UWx1VW41Z1NrdFNPU3FaOHRMTEcySEZOVW50dw?oc=5",
+      "date": "2026-11-28T22:55:13.000Z",
       "via": "Google News"
     },
     {
       "title": "Rockstar Takedown удалила 3007 репозиториев GitHub неофициального порта GTA 6 для ПК",
       "outlet": "Daily Voice Of Asia",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmNkMVFtN05jZnJwMDVBV1l2YlZNUklpcEtucUtESEVLYWhjdzRMeUJwaF9HZFZsQjFxVnVGdEJtd0o3V2dOTFNnVkRyRTBLT2s2ZGkyWGNvR01taEtkUFBmdDFJXzZCUXpoMGhURUNheE52M2dxZzU0YmhLZjIxY05SRWJBZDQxRkIyVlJRN2pRa3gzU202cC1FdGIxZGlxTGxBSDRUeTQ?oc=5",
-      "date": "2026-11-28T19:48:06.000Z",
+      "date": "2026-11-28T22:46:53.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Продажи GTA 6 достигли $3,79 млрд на фоне утечек, цен и вредоносного ПО",
+      "outlet": "theoptimist.news",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2OFdKUUFVMjlwOGxodmxFVnNUWGR4c1ZhNkZLOFltUXZBRDY0VDAyTHhuNHVaYTlaSEhxYlRtTUpMbEl3YTdNaW9UOEVUNGx6SWlocFhRZXR0cWVWTThsU1FjUWdxRGtTZ1d6amVjemh2LVktdEJYU1luaw?oc=5",
+      "date": "2026-11-28T21:25:02.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Take-Two обслуживает 3007 удалений GitHub, поскольку три аналитика поднимают цели GTA VI",
+      "outlet": "ad-hoc-news.de",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVkFsYnRtamVKeEgyRVBzT2F5UmdVRTNNUEZySllsLUcwTTQ4aTQ0VlVtZXRWX25OU1oyVjE4bl9VcFVzNkQ2dTZ6WFRROTdVNm9sVTVKb2hRakpsLVlIbEJ2cDlKelRRVzZLS1R1eVUtRHBHQUpXendhQUZfamZpeGxIaWdtXzJFbzZQeGNEaUFjakwtZkZaUVhYekNfRjJYY2NCZzBqc2t1Vlp3MGcxbTkyZHEyU2ZiWjExUWlBWWdlVHBQUkg1YmVIYXNRSGNrcmU0SUVKWUhaX0IxUXFxS21R?oc=5",
+      "date": "2026-11-28T20:12:38.000Z",
       "via": "Google News"
     },
     {
@@ -9328,9 +9365,16 @@
       "via": "Google News"
     },
     {
+      "title": "Take-Two отправила 3007 уведомлений об удалении, в то время как BofA, Wedbush и BMO разделились во мнениях о ценности GTA VI",
+      "outlet": "Ad Hoc News",
+      "link": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/take-two-fires-3-007-takedown-notices-while-bofa-wedbush-and-bmo-split-on-gta-vi-s-worth/70565625",
+      "date": "2026-11-28T09:43:00.000Z",
+      "via": "Bing News"
+    },
+    {
       "title": "Геймеры GTA 6 спешат перенести игру на ПК, используя искусственный интеллект и предположительно утекшие файлы",
       "outlet": "Minneapolis Bulletin on MSN",
-      "link": "https://www.msn.com/en-us/gaming/gaming-platforms/gta-6-gamers-race-to-bring-the-game-to-pc-using-ai-and-allegedly-leaked-files/ar-AA2iqdWk",
+      "link": "https://www.msn.com/en-us/news/other/gta-6-gamers-race-to-bring-the-game-to-pc-using-ai-and-allegedly-leaked-files/ar-AA2iqdWk",
       "date": "2026-11-28T07:40:00.000Z",
       "via": "Bing News"
     },
@@ -9445,27 +9489,6 @@
       "link": "https://www.aol.com/articles/gamers-using-ai-leaked-files-013102000.html",
       "date": "2026-11-27T17:31:00.000Z",
       "via": "Bing News"
-    },
-    {
-      "title": "GTA 6 наконец-то запускается на ПК благодаря ScarelttPort, но это еще не все: солнце и перестрелки",
-      "outlet": "FextraLife on MSN",
-      "link": "https://www.msn.com/en-us/gaming/gaming-platforms/gta-6-is-finally-running-on-pc-thanks-to-scarelttport-but-it-s-not-all-sunshine-and-gunfights/ar-AA2ipQub",
-      "date": "2026-11-27T17:30:18.000Z",
-      "via": "Bing News"
-    },
-    {
-      "title": "Вышел неофициальный ПК-порт GTA 6, не требующий ручной сборки",
-      "outlet": "OpenCritic",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSzY3elB3UGgweUR3c2NYbU1RbXl3WF92LXNFM044ZXR0N1NIUV81eGYzelkxM296WFBSNDZ2QlBJTmhUYzl4TkptSGxDTHFkSXB0cHhseXY3djJpSTRtLW9IQXN1WGo4M2lNekhnZGhqc1lINE1xcUpTSEwxdUx2elZQZEQ2eVhjUjFQcV9RWjB5MjZNMVE?oc=5",
-      "date": "2026-11-27T17:13:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Проект порта GTA 6 на ПК от CGBJ стал публичным, но исчез спустя несколько минут",
-      "outlet": "OpenCritic",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdlI5bkdzYXMxamRmeUxkSThzRkVUek1KX2RDUGpKdzhYY25KTDZKVUg4bVNmeE1kd2VocElCZDItV1AzQk9EdUMxMGV1aXd2UUREM2xyekhwNThHY1ktQXE5VnltQlgyX284QzZSOEJkQVZoOHIxUVFhN1BmaENpYnlvN2U0eGdDTjNfVkF1T2FhNnFlelB0UjFLNktWdw?oc=5",
-      "date": "2026-11-27T16:47:17.000Z",
-      "via": "Google News"
     }
   ],
   "dmca": [
