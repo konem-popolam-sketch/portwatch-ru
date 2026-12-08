@@ -5,8 +5,16 @@
   <link>https://portwatch-vi.xyz/news/</link>
   <description>Takedowns, leaks, legal news, scams and real progress on running GTA VI on PC.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 01:32:10 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 13:33:41 GMT</lastBuildDate>
   <atom:link href="https://portwatch-vi.xyz/news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Новое на PortWatch: каталог модов GTA VI, протестированных на портах</title>
+    <link>https://portwatch-vi.xyz/news/2026-12-08-mods-catalogue</link>
+    <guid isPermaLink="true">https://portwatch-vi.xyz/news/2026-12-08-mods-catalogue</guid>
+    <pubDate>Tue, 08 Dec 2026 12:12:00 GMT</pubDate>
+    <category>Mods</category>
+    <description>Программы запуска, меню модов, многопользовательская игра и многое другое в одном месте, а тестеры сообщают, на каких сборках тот или иной мод действительно работает.</description>
+  </item>
   <item>
     <title>Новое в PortWatch: оценка fps, перерисованная статистика и главная страница для игроков.</title>
     <link>https://portwatch-vi.xyz/news/2026-12-06-fps-estimator-stats-redesign</link>
