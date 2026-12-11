@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:03:23.511Z",
+  "updated": "2026-12-11T08:04:32.030Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -1928,7 +1928,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1823,
+        "stars": 1819,
         "forks": 117,
         "openIssues": 57,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -2599,12 +2599,12 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 253,
+        "stars": 252,
         "forks": 16,
         "openIssues": 13,
         "createdAt": "2026-11-20T00:25:27Z",
         "pushedAt": "2026-12-04T08:43:16Z",
-        "commits7d": 4,
+        "commits7d": 1,
         "archived": false,
         "missing": false
       },
@@ -2649,7 +2649,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 100,
+        "stars": 101,
         "forks": 15,
         "openIssues": 2,
         "createdAt": "2026-11-19T20:32:01Z",
@@ -2708,15 +2708,15 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-10T03:35:25Z",
-        "commits7d": 29,
+        "pushedAt": "2026-12-10T18:52:42Z",
+        "commits7d": 30,
         "archived": false,
         "missing": false,
         "missingStatus": 404
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "040197b455e1d0311100319ac813255748c7b3c68929b6f85ad27b34215e466a",
+      "readmeSha": "9a6fc2c7b9bb2a3e5f76979ba4526344841b96559d472ae27dba2702bc8fe309",
       "claims": [
         {
           "milestone": "playable",
@@ -3084,16 +3084,16 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-22T14:40:55Z",
-        "pushedAt": "2026-12-08T05:52:26Z",
-        "commits7d": 75,
+        "pushedAt": "2026-12-10T18:25:18Z",
+        "commits7d": 78,
         "archived": false,
         "missing": false
       },
       "assessedAt": "2026-11-24",
       "assessedBy": "claude",
       "claims": [],
-      "readmeSha": "960a86fc7daa088e03ac5055b5ba343db2aa4a1e4feff6af4e26763d2f1f5b63",
-      "readmeChangedAt": "2026-12-06"
+      "readmeSha": "aa22245adf58bd6ed48ba0513a0ebca9ac3379c4e76081a2e9c23eda7b424c9c",
+      "readmeChangedAt": "2026-12-10"
     },
     {
       "id": "seriesx-emulator",
@@ -3588,7 +3588,7 @@
       "verification": "self-reported",
       "stats": {
         "stars": 20,
-        "forks": 4,
+        "forks": 5,
         "openIssues": 0,
         "createdAt": "2026-11-24T22:05:23Z",
         "pushedAt": "2026-11-28T17:49:11Z",
@@ -3631,8 +3631,8 @@
       "kind": "Экстрактор ресурсов",
       "desc": "Консольная утилита и десктопное приложение: экспорт 3D-моделей в glTF, текстур и данных карты из вашей копии игры.",
       "stats": {
-        "stars": 188,
-        "pushedAt": "2026-12-10T13:34:22Z"
+        "stars": 191,
+        "pushedAt": "2026-12-10T22:33:29Z"
       }
     },
     {
@@ -3641,7 +3641,7 @@
       "kind": "Просмотрщик архивов",
       "desc": "Быстрый просмотрщик архивов RPF9 на Rust со встроенным плеером Bink2 и декодером звука ADAT Opus.",
       "stats": {
-        "stars": 134,
+        "stars": 135,
         "pushedAt": "2026-12-07T09:12:52Z"
       }
     },
@@ -3651,7 +3651,7 @@
       "kind": "Просмотрщик архивов",
       "desc": "Просмотрщик RPF для Windows с предпросмотром моделей, текстур, звука и видео. Декодеры использовались в Leonida.",
       "stats": {
-        "stars": 122,
+        "stars": 123,
         "pushedAt": "2026-11-24T07:58:59Z"
       }
     },
@@ -3703,7 +3703,7 @@
       "kind": "Подборка ссылок",
       "desc": "Постоянно обновляемый список open-source инструментов реверс-инжиниринга и слоёв совместимости для GTA VI.",
       "stats": {
-        "stars": 1142,
+        "stars": 1151,
         "pushedAt": "2026-12-09T13:35:58Z"
       }
     },
@@ -3743,7 +3743,7 @@
       "kind": "Извлечение звука",
       "desc": "Извлекает музыкальные потоки (AWC) из архивов RPF9.",
       "stats": {
-        "stars": 21,
+        "stars": 22,
         "pushedAt": "2026-11-30T18:54:02Z"
       }
     },
@@ -3823,7 +3823,7 @@
       "kind": "Просмотрщик архивов",
       "desc": "Десктопный просмотрщик архивов RPF9 в стиле OpenIV: просмотр 3D-моделей и каталогизация данных.",
       "stats": {
-        "stars": 80,
+        "stars": 82,
         "pushedAt": "2026-12-05T14:34:08Z"
       }
     }
@@ -3836,7 +3836,7 @@
       "language": "Rust",
       "stars": 25,
       "createdAt": "2026-11-24T21:56:08Z",
-      "pushedAt": "2026-12-05T12:29:06Z",
+      "pushedAt": "2026-12-11T07:53:03Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -3909,9 +3909,9 @@
       "name": "MiniVI",
       "description": "MiniXS (ранее MiniVI): минимальная занимаемая площадь (самая низкая видеопамять и оперативная память) NVIDIA и AMD Xbox Series / GDK Direct3D 12, совместимая среда выполнения для Windows. Чистый репозиторий только для исходных кодов (GPL-3.0 или более поздней версии).",
       "language": "Rust",
-      "stars": 271,
+      "stars": 343,
       "createdAt": "2026-11-26T15:13:55Z",
-      "pushedAt": "2026-12-10T13:55:09Z",
+      "pushedAt": "2026-12-10T21:27:47Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4034,7 +4034,7 @@
       "name": "openrage",
       "description": "Кроссплатформенное приложение и интерфейс OpenRage для GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 44,
+      "stars": 45,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -4216,7 +4216,7 @@
       "language": "Rust",
       "stars": 2,
       "createdAt": "2026-11-24T14:49:14Z",
-      "pushedAt": "2026-12-04T11:59:07Z",
+      "pushedAt": "2026-12-09T22:48:23Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4489,9 +4489,9 @@
       "name": "VictoryX",
       "description": "Экспериментальная среда выполнения, совместимая с Xbox Series, для Windows, ориентированная на собственное исполнение, точность рендеринга и производительность.",
       "language": "HLSL",
-      "stars": 16,
+      "stars": 17,
       "createdAt": "2026-12-03T01:14:34Z",
-      "pushedAt": "2026-12-10T04:20:59Z",
+      "pushedAt": "2026-12-11T05:45:38Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4622,7 +4622,7 @@
       "id": "auto-clone-networks",
       "pattern": "Networks of cloned repos",
       "label": "",
-      "count": 100,
+      "count": 102,
       "reason": "Приманки-установщики и перезаливы с одинаковыми названиями или описаниями в нескольких репозиториях. Автоматически помечаются скаутом.",
       "members": [
         "FREE-GTA6-LOADING/.github",
@@ -4724,7 +4724,9 @@
         "Deathedit/larp",
         "vividd034-beep/larp-amd",
         "ExzoTikStyle/larp",
-        "ozqari/larp-2060"
+        "ozqari/larp-2060",
+        "Amelo32/larp",
+        "wheres863/Save-where"
       ]
     },
     {
@@ -10322,25 +10324,11 @@
       "pushedAt": "2026-12-04T09:44:06Z"
     },
     {
-      "repo": "NeutronDustPillage/GTA6-Leonida-PC-Research",
-      "reason": "thin (substance 0)",
-      "auto": true,
-      "seenAt": "2026-12-04",
-      "pushedAt": "2026-12-04T13:28:14Z"
-    },
-    {
       "repo": "hyperkomododevastate/GTA6-Windows-PC-Port",
       "reason": "thin (substance 0)",
       "auto": true,
       "seenAt": "2026-12-04",
       "pushedAt": "2026-12-04T13:28:09Z"
-    },
-    {
-      "repo": "GreenMaharajaCount/GTA6-Vice-City-Port-Research",
-      "reason": "thin (substance 0)",
-      "auto": true,
-      "seenAt": "2026-12-04",
-      "pushedAt": "2026-12-04T13:27:52Z"
     },
     {
       "repo": "FloodJourneyman/GTA6-PC-Port-Project",
@@ -10392,13 +10380,6 @@
       "pushedAt": "2026-12-04T14:48:28Z"
     },
     {
-      "repo": "appdoze/gta6-save-cli",
-      "reason": "thin (substance 34)",
-      "auto": true,
-      "seenAt": "2026-12-04",
-      "pushedAt": "2026-12-04T15:59:24Z"
-    },
-    {
       "repo": "Vicityy/Vicity-Gta6-port",
       "reason": "no real README",
       "auto": true,
@@ -10425,20 +10406,6 @@
       "auto": true,
       "seenAt": "2026-12-04",
       "pushedAt": "2026-12-04T17:03:27Z"
-    },
-    {
-      "repo": "justmat3j/neutron",
-      "reason": "no real README",
-      "auto": true,
-      "seenAt": "2026-12-04",
-      "pushedAt": "2026-12-04T19:22:28Z"
-    },
-    {
-      "repo": "Mustafa3654/phoenix-nvidia",
-      "reason": "thin (substance 28)",
-      "auto": true,
-      "seenAt": "2026-12-04",
-      "pushedAt": "2026-12-04T21:54:19Z"
     },
     {
       "repo": "RhythmBunting/Dishonored-2-2026",
@@ -11890,411 +11857,614 @@
       "pushedAt": "2026-12-10T12:36:36Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "repo": "SurgeMessengerCry/GTA-VI-PC-EDITION",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T15:42:55Z"
+    },
+    {
+      "repo": "Dekubi/Dekubi-Ally-X",
+      "reason": "thin (substance 15)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T14:57:05Z"
+    },
+    {
+      "repo": "VortexBakerLink/gta-6-early-access",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T15:42:01Z"
+    },
+    {
+      "repo": "CreatureCommander/GTA6-PC-Portable-2026-2027",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T16:14:33Z"
+    },
+    {
+      "repo": "aisk/DirectLLM",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T14:57:33Z"
+    },
+    {
+      "repo": "cosmic-canopy/kama-gdk-windows",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T14:29:22Z"
+    },
+    {
+      "repo": "gitlab.com/mytcyxy/jinyongtaiwan",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T15:52:13.909Z"
+    },
+    {
+      "repo": "gitlab.com/Tramposo1312/sols-launcher",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T15:45:46.978Z"
+    },
+    {
+      "repo": "foldedapples/kestrel",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T19:38:02Z"
+    },
+    {
+      "repo": "0Batataaa0/report-builds",
+      "reason": "thin (substance 20)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T19:34:12Z"
+    },
+    {
+      "repo": "nguyennb12/gta6-portfolio",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T17:49:54Z"
+    },
+    {
+      "repo": "douglassantos9751-cloud/openiv-modding-tool",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T19:04:37Z"
+    },
+    {
+      "repo": "foldedapples/chocolate",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T21:13:52Z"
+    },
+    {
+      "repo": "vs-sr-dev/flick",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-11-11T09:38:49Z"
+    },
+    {
+      "repo": "AloysHF/HyperScanEmu",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-09T06:06:30Z"
+    },
+    {
+      "repo": "blue-devil/sct-ida-nios2",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-09T21:10:09Z"
+    },
+    {
+      "repo": "Ehvox/kyty-gta6-bc250-steamos",
+      "reason": "thin (substance 19)",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-10T22:43:13Z"
+    },
+    {
+      "repo": "NeutronDustPillage/GTA6-Leonida-PC-Research",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-09T05:04:46Z"
+    },
+    {
+      "repo": "GreenMaharajaCount/GTA6-Vice-City-Port-Research",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-09T05:04:24Z"
+    },
+    {
+      "repo": "justmat3j/neutron",
+      "reason": "thin (substance 1)",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-06T08:04:52Z"
+    },
+    {
+      "repo": "0x000NULL/vicerpf",
+      "reason": "thin (substance 26)",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-11T01:43:55Z"
+    },
+    {
+      "repo": "sai2fast/zword",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-10T19:39:23Z"
+    },
+    {
+      "repo": "wildesPepega/larp-rpc",
+      "reason": "thin (substance 7)",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-11T04:41:08Z"
+    },
+    {
+      "repo": "open-n-create/savegarage-gta6-personal",
+      "reason": "thin (substance 26)",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-09T00:45:38Z"
+    },
+    {
+      "repo": "youyouguoke/GTA6porttracker",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-11T04:37:50Z"
+    },
+    {
+      "repo": "gitlab.com/redhat/centos-stream/rpms/langtable",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-11T02:43:02.050Z"
+    },
+    {
+      "repo": "DevelopAway/VIctor",
+      "reason": "thin (substance 11)",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-11T06:48:49Z"
+    },
+    {
+      "repo": "gu1921859237-commits/gta6-port-cn",
+      "reason": "thin (substance 33)",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-11T06:46:47Z"
+    },
+    {
+      "repo": "cicicitroen/pascal-gtx10",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-11",
+      "pushedAt": "2026-12-09T17:35:48Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-11",
       "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил Rohitghosh14/gta6-review-sentiment (инструмент, содержательность 44)."
+      "text": "Скаут обнаружил kaazyxx/projet-yasmani (возможный проект, содержательность 71)."
     },
     {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил NotHGM/save-garage (возможный проект, содержательность 39)."
-    },
-    {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил alonesch/ViceTrack (инструмент, содержательность 42)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил ajeuphoria/gta6-review-sentiment (возможный проект, содержательность 37)."
     },
     {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил alexec0de/GTA6OptimizationPort (возможный проект, содержательность 37)."
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил modpapi/scripthook-vi (возможный проект, содержательность 81)."
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил mthblnnn/KovaGTA6 (возможный проект, содержательность 75)."
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил AntiDajjal/m0-mod-menu (возможный проект, содержательность 80)."
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил imyatesy-cmd/gta6-pc-tracker (возможный проект, содержательность 36)."
-    },
-    {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил lukinhasnojento/gta6-port-knowledge (возможный проект, содержательность 61)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил AntiDajjal/m0-mod-menu (возможный проект, содержательность 83)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил Amaterasu-leox/portfolio-gta6 (инструмент, содержательность 51)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил imyatesy-cmd/gta6-pc-tracker (возможный проект, содержательность 35)."
+    },
+    {
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил Caionickpi/KaynVI-Fork-GTA6 (возможный проект, содержательность 44)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил Amaterasu-leox/portfolio-gta6 (инструмент, содержательность 53)."
+      "text": "Скаут обнаружил alexec0de/GTA6OptimizationPort (возможный проект, содержательность 37)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил mthblnnn/KovaGTA6 (возможный проект, содержательность 75)."
+    },
+    {
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил anonymousm3/HappyNvidia (возможный проект, содержательность 43)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил Hdpjiax/VICE-CORE (возможный проект, содержательность 86)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил HXCK3D-off/xbox-gdk-android (возможный проект, содержательность 90)."
     },
     {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил ReZOnGithub/VIctory-lap (возможный проект, содержательность 91)."
-    },
-    {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил Americas-Launcher/AmericasLauncher (возможный проект, содержательность 66)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил Hasusmogus/foxhole (возможный проект, содержательность 65)."
     },
     {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил Dekubi/Dekubi-Ally-X (возможный проект, содержательность 60)."
-    },
-    {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил thementorswtor/PROJECT_ALPHA (возможный проект, содержательность 77)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил TeoAra/ArcLab (возможный проект, содержательность 58)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил 0xjohnnydev/macbox-gdk (возможный проект, содержательность 89)."
+      "text": "Скаут обнаружил 0xjohnnydev/macbox-gdk (возможный проект, содержательность 87)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил JaumeMarRib/foxhound-Kestrel (возможный проект, содержательность 53)."
+      "text": "Скаут обнаружил JaumeMarRib/foxhound-Kestrel (возможный проект, содержательность 52)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил mehrsamhorizon/IranianLauncher (возможный проект, содержательность 46)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил caiocpl/victory-low-end (возможный проект, содержательность 69)."
+      "text": "Скаут обнаружил caiocpl/victory-low-end (возможный проект, содержательность 68)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил qevyx16/GTA-6-Port-Xbox-Series-S-to-PC (возможный проект, содержательность 37)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил all3n1k/VIctory-RTX3090 (возможный проект, содержательность 68)."
     },
     {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил Archivist-Atlas/gta-vi-astral (возможный проект, содержательность 91)."
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил viper-community/viper (возможный проект, содержательность 75)."
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил JzM1ckey/Mriya (возможный проект, содержательность 90)."
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил ExCorvus/whibwhi-linux (возможный проект, содержательность 69)."
-    },
-    {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил PlayGreg6Web/playGreg6web (возможный проект, содержательность 77)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил viper-community/viper (возможный проект, содержательность 75)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил oliedevofc/WelcomeToVice (возможный проект, содержательность 44)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил 9fm7w49b88-eng/macncheese (возможный проект, содержательность 76)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил NotADonkey44/NightDrive-Reloaded (возможный проект, содержательность 77)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил Tiny-Lane/vicebox (возможный проект, содержательность 74)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил Archivist-Atlas/gta-vi-astral (возможный проект, содержательность 91)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил MehrsamMod/MaureBox (возможный проект, содержательность 46)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил ExCorvus/whibwhi-linux (возможный проект, содержательность 69)."
+    },
+    {
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил widecoocaa23/Leonida-backup (возможный проект, содержательность 71)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил parkzinc/chemikl-project-launcher (возможный проект, содержательность 36)."
+      "text": "Скаут обнаружил parkzinc/chemikl-project-launcher (возможный проект, содержательность 35)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил elgatosr330/gta6-scarlett-research (возможный проект, содержательность 91)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил Minelliam-dev/Ybox (возможный проект, содержательность 54)."
+      "text": "Скаут обнаружил Minelliam-dev/Ybox (возможный проект, содержательность 53)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил ajcorrea/Project-Radhan (возможный проект, содержательность 67)."
+      "text": "Скаут обнаружил ajcorrea/Project-Radhan (возможный проект, содержательность 66)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил jowascoolngl/Scarlett_master_exe-MandyPort-PR- (возможный проект, содержательность 72)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил Danxney/mandy-android-port (возможный проект, содержательность 83)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил ivnls/IntegratedArc (возможный проект, содержательность 87)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил bibaabooo/gulfstream (возможный проект, содержательность 70)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил MRSEEO/VIctory-Intel-Arc (возможный проект, содержательность 84)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил elaboratecl/VIctory-AMD-4K (возможный проект, содержательность 83)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил hanpa111/leonida-meshcompute (возможный проект, содержательность 72)."
+      "text": "Скаут обнаружил hanpa111/leonida-meshcompute (возможный проект, содержательность 71)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил ProjectAmbrosia/AmbrosiaVI (возможный проект, содержательность 69)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил DamiMV3/Project-Nyxaris (возможный проект, содержательность 73)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил whyujjwal/macbox-gdk (возможный проект, содержательность 90)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил ajufeng/mandy-copy (возможный проект, содержательность 83)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил MatyEjsr/xcl-ultimate (возможный проект, содержательность 93)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил Utkar5hM/iron-biscuit (возможный проект, содержательность 90)."
+      "text": "Скаут обнаружил spacexjr/Netherite (возможный проект, содержательность 77)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил MacAttack1/Lockhart-Nvidia (возможный проект, содержательность 79)."
+      "text": "Скаут обнаружил Doll-Eye/forza-motorsport-mac (возможный проект, содержательность 37)."
     },
     {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил spacexjr/Netherite (возможный проект, содержательность 69)."
-    },
-    {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил RedLightDOWN/VIvidia (возможный проект, содержательность 98)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил blockgameentity/Bloody (возможный проект, содержательность 90)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил x6j1ZiqfbxA3u12HVk/Project-Americas (возможный проект, содержательность 75)."
+    },
+    {
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил cat-project-hat/wave64 (возможный проект, содержательность 77)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил Hugo373/fidelity6 (возможный проект, содержательность 69)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил maxritter/palmera (возможный проект, содержательность 84)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил VictoryX-dev/ProjectZero (возможный проект, содержательность 90)."
     },
     {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил 19x1/T2 (возможный проект, содержательность 48)."
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил MahanYTT/VIctory-MA (возможный проект, содержательность 90)."
-    },
-    {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил VIctory-MA-build/VIctory-MA (возможный проект, содержательность 66)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил dhannyell/chomp (инструмент, содержательность 72)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил Tommy0412/forge9_gui (инструмент, содержательность 43)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
-      "text": "Скаут обнаружил cyberpulse2077/OpenSix (инструмент, содержательность 64)."
+      "text": "Скаут обнаружил cyberpulse2077/OpenSix (инструмент, содержательность 60)."
     },
     {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Скаут обнаружил 0x000NULL/vicerpf (возможный проект, содержательность 64)."
-    },
-    {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил ToufikBenJaa/ViceKit (возможный проект, содержательность 39)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил Mashrien/game-archive-stream (возможный проект, содержательность 45)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил Wjesuah28/rpf9-forge (возможный проект, содержательность 37)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил SentinelInteractive/SentinelVI (инструмент, содержательность 35)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил rpfexplorer/ViceViewerVI (возможный проект, содержательность 41)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил b1tninja/gta6 (инструмент, содержательность 37)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил larpalpatin/LarpCeption (возможный проект, содержательность 90)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил edwardteach247/ButterCream (возможный проект, содержательность 83)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил nogueiraaaabb/aura (возможный проект, содержательность 62)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "new",
+      "text": "Скаут обнаружил letilav0/VISE (возможный проект, содержательность 77)."
+    },
+    {
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил Slaktarn700/SlaktarnVI (возможный проект, содержательность 68)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Ahmet-Dedeler/GTA6-Asset-Info (содержательность 44)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering (содержательность 52)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Xbygone/victory-bygone (содержательность 53)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Xbygone/victory-bygone-deletion_scheduled-89606450 (содержательность 44)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Ahmet-Dedeler/OpenScarlett (содержательность 39)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Ahmet-Dedeler/SixNG (содержательность 52)."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "kind": "new",
       "text": "Скаут обнаружил gitlab.com/Ahmet-Dedeler/Percy6Stars (содержательность 44)."
     }
@@ -12459,6 +12629,14 @@
       "top3": 89.3,
       "furthest": "playable",
       "tracked": 45
+    },
+    {
+      "date": "2026-12-11",
+      "leader": 91.3,
+      "leaderId": "belobug",
+      "top3": 89.3,
+      "furthest": "playable",
+      "tracked": 45
     }
   ],
   "scout": {
@@ -12500,12 +12678,138 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-10T14:03:23.511Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 166 new candidates, 0 flagged, 5 errors.",
-    "lastDmcaCheck": "2026-12-10T14:03:23.511Z",
+    "lastRun": "2026-12-11T08:04:32.030Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 171 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-11T08:04:32.030Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "Какой компьютер нужен для GTA 6? Создание установки для стабильных 60 FPS",
+      "outlet": "NEWS.am TECH",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiaHFZNm1QZGhBVHVEYjI2RWQ0cE5jd2JZZzhncGQ2UzkyenZ2b3NqVUVKZm1SZ0tmWVZCMEktLXFGM2JVcW9fOQ?oc=5",
+      "date": "2026-12-11T06:30:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Издатель GTA VI добрался до основного фан-порта игры для ПК через Cloudflare",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR3ZOSnU1TGlhWlFERU1uN2FyX0FJUlhZeGxNSWtKT2dKRkVBWTA0RmgxcUNNRW44TkF1TmhRU0ozSGtxZkJCMlZiRzJqclRJYS1sZ2dZcTVObG90RkxxaVp5alRSbFlYRHIzSGtWYVlLQjN3Z1FFQ1hxSkpZX2J5Z2w2VVlJLUVVbGlrX0Q1ZnZOYXRmcDltSWJCcDFibXNVa0ZqejNybE9CNGNEamhtb3BONTlRUQ?oc=5",
+      "date": "2026-12-11T05:32:30.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Rockstar планирует создать клоны GTA 6 с искусственным интеллектом в преддверии выхода на ПК в 2027 году",
+      "outlet": "Limapagi",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nQ0lkbnBKbFdfdkpfWGdYXzBBSnF6QWlrQno5Ri1ISFRJZl9DTVpaMUNzNmplMzBjaEdFWjdIRDYzRGtzc281VmhKTEZndnVHWFp6SlJfOGpuNXAyMWhPZzBkY20?oc=5",
+      "date": "2026-12-11T03:54:17.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Rockstar планирует выпустить GTA VI на ПК в первом квартале 2027 года на фоне клонов искусственного интеллекта",
+      "outlet": "BeritaJejaring.co.id",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuVGdTMHBpZm5VbXBlWlo1SEE5S3dLckx6LW05VWxoQjM2VWdTTmE4T0ZnZ0NpZi1tLUJxTjR0WElQXzYzMUVpY0F2eGxwbjBDY01WbFRIS3BtNTdCWFN5Q2JMaEZhSDJHSld3M0NQNEpGYUI0dXJz?oc=5",
+      "date": "2026-12-11T03:49:07.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GitHub поддержал связанный с GTA 6 эмулятор PS5, а затем нажал «удалить», сообщает Kotaku",
+      "outlet": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1SjhxbGdOM21FMzZBTWFpOUpUV3VGd2xaN2JFMUtsdE9vY0piU2JRSUR5dTM2RU1mOHJnSzFKMUFzTmwyTzdB?oc=5",
+      "date": "2026-12-11T00:47:47.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 лидирует на Game Awards 2026 из-за утечки подробностей о ремейке KOTOR",
+      "outlet": "Peradaban.id",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjRW16dFhodU5UWFkwWUYwXzRhMHJjU1JBX2RUOThQcDllMEJQUWw0MGlfeVpEMDZaczR6SHd6bmEwcUlUOE4xVjRQeHhkR0VxcDRXVUUxMVFPbW5pNGNGbkNiRGs?oc=5",
+      "date": "2026-12-10T23:56:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Утечка GTA 6, утверждающая, что глава 5 находилась в «аду разработки», всплывает после того, как была зафиксирована почти каждая деталь",
+      "outlet": "Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT0JZMzRURXItOUFJZTFpUUlyYnJLRUxzTDJhdUk1TTVGbWpVb1ZQSUhYZWJVSkFxZDJqeFJJN1BDN0x5VFhuYy1zV2c2c1BUMm9RM3dxdU9MejFpWUpPd0xkbUFIcU5PaVlnQ2Q2a0lpQ1dOenBEcXJQblh0bTJpMm8tRjZKeFVheXNsbmJLWURJUkdvb2pORFN3MDdtMFgwRVFwS04tUUstY2VVaW5PRzdJaEU5bUpzbnRVZ19CUFdkUmJ1bmdNTHdrdWdoMXY1?oc=5",
+      "date": "2026-12-10T21:11:11.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Rockstar выпустила GTA 5 на ПК через 19 месяцев после запуска PlayStation 3 и Xbox 360. Что это значит для GTA 6?",
+      "outlet": "Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLTh6dmdxUno5bXU0OTZHUUI2QUtGMllOU1F5Ujg3QmpTWDE0MnFQWlRvNGdjZ1M1dks4TUV2Wk1NRmkwS2Qxd1p4UGtiUWw2RFZaOFNrUGNVWjJSTi0zUzhYaTVmRFRwSXhlazJodmRjdFVFRWREQzNmVFdUcDJNMndPSFg5dw?oc=5",
+      "date": "2026-12-10T19:27:30.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Версия GTA 6 для ПК получила официальное подтверждение, поскольку новое обновление Steam вызвало спекуляции",
+      "outlet": "NoobFeed",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfRUJoWE5KeEkyTmlhb3pRNG03OGpmUUplSlRPZ3QxT013V1VqZXNxUk5pUkl5elNoM0RYYjlwSTNWZmZyTU03ZkVVZV9zZXBpcE53b0FpSWVNNXo5VlpBdHBFQk1sRVBX?oc=5",
+      "date": "2026-12-10T18:51:09.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Радиоведущий GTA 6 отклонил песни для своей станции, потому что он на самом деле «ненавидел» группы",
+      "outlet": "Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZTRqNjhiY25aRmZ5emowMmFodFBvR2VwQm9Rb2JaRnE1amJsb21oSFFRV0pFdGV3dTh5emh6azJlYVRDTnRjVHoyRWZ2XzdROUt5amRTUjhHQ0F2d1NsdEVWRWx0STFLS0V0Zk44QXdvZlRwV0JSaEpfc0dkNkg5c3pFXzhzRFlGczNNajRWWmdzN2ZRNGVqQXN0VkRoZkx6enZjX3dNODlCd3B2Vy1jYnZLSm9rQi16TVVXTg?oc=5",
+      "date": "2026-12-10T18:37:04.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Отчет об утечках GTA 6 Online в многопользовательском режиме. Окно с датой выхода",
+      "outlet": "PlayStation LifeStyle",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkhYMHlHbDhNVTU3VVhDdkhRNkFmSnZFNjd2QW0zYndOcFpSbjVocVJ1V2F2bFI5T0JOS1dYOXQtQ3BQc1N3NEk2SFFDTVJ0TlZIT3Y0cDVmeFFwcEFOYXhrNDZDMmdZYjA3RmZyS1hzZW9yRHZRazluc19CaVVNWHdCaENWSmVZX083Z0ZRRHRWd0pJbzBoYkdNVXVmd9IBowFBVV95cUxQMkhMdy13dFY4dFhZRjNZSEZsXzZvWjN0SHhqUTFKdXFkNXJnYnFoS25RRDRHR3dQc3BRQmViTU4tWGw1LXpRbE80Y2gxY3htaE9zNmdlLUVXNVdPb3BySm91TGY3THlsT1J4b3lJWjhMaElaYVVNZUg1YjRBVjNEcjNMMGJPRzhkNkFSZ3RyM2N2UU1JbFJXNHdlMVJCd3cwWUNZ?oc=5",
+      "date": "2026-12-10T17:16:10.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Утечка окна релиза онлайн-режима GTA 6 подтверждает, что нас ждет долгое ожидание",
+      "outlet": "IMDb",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11OG9MMUlPUWk1NkczUG1PWjRZV0ZsUHZZUS1ocktVVkxfWEp0REszdDdZbW16eDBTYWl0UTh4V1pQMG5kdzI3NXdmeUc4UQ?oc=5",
+      "date": "2026-12-10T16:19:54.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Grand Theft Torrent: Первые дни утечки GTA 6",
+      "outlet": "Bitsight",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
+      "date": "2026-12-10T14:20:58.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Утечка GTA 6: что данные BitTorrent говорят о Swarm",
+      "outlet": "Bitsight",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
+      "date": "2026-12-10T14:20:58.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Релиз GTA VI вызвал новую волну вредоносного ПО",
+      "outlet": "Huntress",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkM09GSWkyenF6TDlHdWpkcXg1UnJkSnB2VWNNVlNUYVJ1X3NfSXRFSWtUdGFLdXRmS3VyWFZNOFBOV3FSMFRLdVR6cE51Z1lER2l6YjhJTQ?oc=5",
+      "date": "2026-12-10T13:59:22.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Утечка указывает на другую дату выхода GTA 6 Online: Rockstar сбивается с пути в разработке?",
+      "outlet": "MARCA",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYm5mTmFCLWJZUTdQMVhiUjJuYzJrVHNLZ1pmLVVxNlB1UEhKUWZJVHVkZGt6QjBaZW5kUmFMdGQwaHZCYnozbzlqdjNuN21wQ3I0SmdsVDhzcHo4eWpFaThvNDExamlRS01sRWdwZENxVUZKb0xOYk5PMTlIN2RCNGgyWGZNSkhYb1I0T1ZVU3NuOXJidXJHMVZ5QjlTbjloUTUwMFBiNllhWVN3RURGMHJ0a1NnQno3WGlkVk1MWVBoemZQMGZCdjhsUmQxWGNvd2ptRVhqbl84WFhFWmUydkJSUmpyRlNIZ0hn0gHrAUFVX3lxTE4tMjZXSnpLSjBqUEdiTU5nVUl0MmNOOFZ5VDlDdzRpbU9ieGh2VEZ2RElRYTI3eWFIOUFJX3UtajVycm94Q2hJclBrZmhnbjcySHQ3Y3I1UzZaTXFhaWhUYjlVTms5YzBhVEdfR0hUWV84RDJqWG96SHJhUzYxdVktclFFaHFTYWNIc2p1S0QzcjhMMTZYVmFGNWlRdHhmRGp5WndRYTZMNXJDSmNfSFZfMmc5N0ROZ1ZfVXJIR0xhUEhlNy1FV2xCb042Z19WcjI4UUlhaENCM0twLXZsMVB4VFN1amVIRF9wN1U?oc=5",
+      "date": "2026-12-10T13:14:22.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Дата выхода GTA 6 Online дальше, чем вы думаете, говорится в отчете",
+      "outlet": "Forbes",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3FpbGUyR0lGblFVOW5zZ3JSNzlzY2Y2YXJfY1NKMnZ5cXpDWHg4Ylo5SlBiNVRXc1BCb3ZNS1FRMjRBYkw5T0twZDJVN1BfSTFJclJqQUR3ajFlc2M3SVZxNk9veGRsMGRKYkl6bXQ1V3dpSTJRSVFhYXYtYTFySm5rT2FmcFhIQjZQRzFpbk9tQ25DRkI2S1FLX0xYREhfc2R5SzhjanF6b1dtTUR6dnZjNGcwUDRpNXc?oc=5",
+      "date": "2026-12-10T13:07:30.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Поклонники GTA 6 готовятся к масштабному раскрытию Netflix после крупных утечек игрового процесса",
+      "outlet": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGd2X1otUDdfZTNSZHZia3ctR3JMUkdEMGI2WngwUjR4VTItZktFNTNveENaamY3Z1cyRDFJWFlLY29wQnZTNFVieW1fbEhRd3FWMU1ta2t2MDNycm1WSVZUNTdNLXc3UVRTRjdKLWc1UGZMcnJra3JyWXJFMG5WQ3ZUd2hyc1ZfXzVIekNObUo1Tkpfb3pvOHA0R1JWdzBkYXhwbU1R?oc=5",
+      "date": "2026-12-10T11:53:28.000Z",
+      "via": "Google News"
+    },
     {
       "title": "Сетевой режим GTA 6 может появиться не раньше лета 2027 года или позже, утверждается в отчете, что даст Rockstar хорошую возможность заранее привлечь к участию ПК-пользователей.",
       "outlet": "Rock Paper Shotgun",
@@ -12514,10 +12818,24 @@
       "via": "Google News"
     },
     {
-      "title": "Утечка окна релиза онлайн-режима GTA 6 подтверждает, что нас ждет долгое ожидание",
-      "outlet": "ScreenRant",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QV1FPM1duYk9MMXFuV2hmRmU1ZnhNR0FCWlNIdWNOdHVqc3NxUWZ3NENrTTRDVnFtdHRzWVp3NWI5dUl3MGVCSTFxM1E0UDNFSVpHZWJNeHZjcFdBR2VxRUxEMWlaRm1NeWVyaFJnYw?oc=5",
-      "date": "2026-12-10T10:43:56.000Z",
+      "title": "Сообщается, что незаконный порт GTA 6 для ПК теперь работает на портативных системах",
+      "outlet": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjVwS3ZVcEVIRTUzcFVFYXdUQlNFcGJHVVFkdUYxUlV1emxPendIVjZ4WWNLR1JDQVVVcDJQYmM0YnlLWml5VTJXTGgxdksyRXF4MjhTLXVtVHFJRWxONTFKcmdXQVA4VnBIVGxSNmhJTWh1SUJxc05DYmFoSlpQNjhjekE0YWVVWURic1luTGl6TlgycGc1ZlFhTQ?oc=5",
+      "date": "2026-12-10T09:25:37.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Новые обновления Rockstar SteamDB вызвали слухи о выпуске GTA 6 на ПК",
+      "outlet": "TechJuice",
+      "link": "https://www.techjuice.pk/new-rockstar-steamdb-updates-spark-speculation-about-gta-6-pc-release/",
+      "date": "2026-12-10T09:17:00.000Z",
+      "via": "Bing News"
+    },
+    {
+      "title": "Удаление Project Leonida - порт GTA 6 на ПК и сохранение",
+      "outlet": "virus.hr",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMy1GZTBkV3pSREdpalI5eEViTFpwS1k1MTB3QXpCbF9neFhEVVZmSzUweVZhVDU3RWVkbE9ZVy1MYnE4UGkwWnFNRnZSdzdhU3puYno0RUYwaGFDUmxDRnQ5QXk3YXJpazhvVDRtekdxTl90Q0d2TXRVLUdjNmVPVjBWanR6eXFQQzA5eVRNTQ?oc=5",
+      "date": "2026-12-10T09:00:00.000Z",
       "via": "Google News"
     },
     {
@@ -12528,10 +12846,24 @@
       "via": "Google News"
     },
     {
+      "title": "Отчет: онлайн-режим GTA 6 не запустится до лета 2027 года или даже позже",
+      "outlet": "MP1st",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QR0tmVVVsNUp2RUJZWEl2VGNQMFlJSFdvYVQ2dnNnUmRoNGFwcVcwVjhxWnRJYV9XRzVHYmU0TmtqcHJOQU82MkVKd2RKakNCQUN5dlNySzl2RWp2UzA1MXBCZFk?oc=5",
+      "date": "2026-12-10T08:43:08.000Z",
+      "via": "Google News"
+    },
+    {
       "title": "Утечка времени онлайн-запуска GTA 6: когда вы можете ожидать появления многопользовательской версии в Индии",
       "outlet": "Digit",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTzk0OFhDdHA0WHZ6ZTR3b2dyMDloeWp5NnZCUnFSUzRQMmc0djdrNWJFZDlSUmRUc0NJenQyMzB2NV9aSUttMm5SS1NPWnlzckptLTliRzJCeWFGdHNFQV9fLS10WlcwU01zbHplck1vZXpOeWhqOWhDSTJCbFkwZWVXVlNRdzZrdTV5V2Y1RWtxZzZLUzNxTVdWR3FHajVDVWxlNTlVdkFpWUpFS05IZ0ZJaWljd2NCMkJDUnNDNllCdHFkT2Jwc1N5MGxGS3pkRHhR0gHaAUFVX3lxTE9yUXQ5UUpmdUxMYWw0MFlnakNnYVd0czFDQll5QkZVTGhBLUJBYm1OYTlpbm85M09ka3dMZ0lKeV84SWh3bWxwd0lrVnJhalFRRjROdWoyS3p2Q0ViVmEtSXhRNEJZUGRjbjI3R1hzbTVuVFJYV0h3SUx6akw1MFY4c01wejliUFRRWGlhTE1ncENFYXBsSVEta2c5VGs1TWFUblhYUWd1SV8ya1EzUnlGRE9xRU9VOUx4azBUbW1KbW56N1NhTmlvaTBIN2k4Q0xVaGc3RHBOZEJR?oc=5",
       "date": "2026-12-10T07:45:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Как запустить GTA 6 на ПК в 2026 году 🔥 | Лаунчер LarpCity для Америки | Учебник на хинди | РТХ 4060 #gta6",
+      "outlet": "YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BYlg5UmFqZ3VlVVp2WDdRX01lRXhEVmZQaFBfWGhqUU5qeURFQVNIT2xvNldlQllCQzNTR3A0UXZnTVdKVThIMFdCdWtIeFltQ3dROHhLeXVNYVBG?oc=5",
+      "date": "2026-12-10T07:14:19.000Z",
       "via": "Google News"
     },
     {
@@ -12542,179 +12874,25 @@
       "via": "Google News"
     },
     {
-      "title": "Дата выхода GTA 6 Online дальше, чем вы думаете, говорится в отчете",
-      "outlet": "Forbes",
-      "link": "https://www.forbes.com/sites/paultassi/2026/12/10/the-gta-6-online-release-date-is-further-than-you-think-says-report/",
-      "date": "2026-12-10T05:07:00.000Z",
-      "via": "Bing News"
-    },
-    {
-      "title": "Релиз GTA 6 для ПК: списки Rockstar в SteamDB зажигают разговоры",
-      "outlet": "destroy all fanboys!",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSTMtbnpmeG5rRml1eExVYzBUcmxUUmxFcnhkUU9vVGZfbl9SaUlmaVBBRFRHUWFGUURRUHc5a0Q5aGtmem81UHFUcVdRVGNvWEluVEhvN3Vvc2xzN3JVcWk3dlNnNktUemYteWphLXVSUnEyVDdsSzJsSnRxUmtWX1AwZXFvMVFFTGNr?oc=5",
-      "date": "2026-12-10T03:47:23.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Слухи о выпуске GTA 6 на ПК растут после новых обновлений Rockstar Steam",
-      "outlet": "OpenCritic",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEIzUGRUYl90QlgwMGIyTFJicm51NU9tUWZaLTZsWUJZNVl2YmNpdVRWX0lZeXFnN1lWV1E3MkdvYXpPc2FWZV9raGNsdUVkNDlZWWZOU0FldW1KWGlYa3lGUnhxbWVKZnlEOEdkdUVuQmROUmZUaGNva09VV2swSUlVRU1HaGthSnJfQmVGa21MLUZmcjNob1F1X3JPZUg0TktjVQ?oc=5",
-      "date": "2026-12-10T03:42:11.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GitHub поддержал связанный с GTA 6 эмулятор PS5, а затем нажал «удалить», сообщает Kotaku",
-      "outlet": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1SjhxbGdOM21FMzZBTWFpOUpUV3VGd2xaN2JFMUtsdE9vY0piU2JRSUR5dTM2RU1mOHJnSzFKMUFzTmwyTzdB?oc=5",
-      "date": "2026-12-10T00:23:10.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Слухи нарастают, когда выйдет версия Grand Theft Auto 6 для ПК (TTWO:NASDAQ)",
-      "outlet": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM19zM2ozdFl6eDZ5ZEF4U0t2eklLTmNOVlBhbkRKTmtfNkRXNDZybXNqX0RraWVkcTY1NHZObVU1dlZHOHk4dUFGVENYbFNMOVNHdjZndC1CY3NjTTNTeU91NDc1Ml9IbjFrZkhIRFJpUzZYM0VkSHN5a2dXREFIUzYwRjlieWlNcWRYZndYdFZNUmpZVVpmSm9MSkpCelltUFlHQi1qcFoybUNC?oc=5",
-      "date": "2026-12-09T22:53:54.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Сообщается, что GTA 6 Online не готова и выйдет летом 2027 года",
-      "outlet": "TechPowerUp",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeTN6QmVDdFJtd09ydUtCalpFMW9UTDFmU2d5SnMtYUVEczNpX1NZLTdsVlB1dVdUV1ppWVZxeFJ0VDluX0Y5SWhTQlVvbnBCdmhBVkRUOUNKUGJDaE9faTlLZU9oM2FTMTluYzdyczdoRmMzVXV4Y0Z2NWwyMHZ6bXlvYTIwWTFmQ203ejdnYmxKQdIBlwFBVV95cUxQdXlPdzBuVS13UVVqMnRiRHFQdlAtMF92cVkxX3VRd1FSamdCbHE2VU80MGs4eFByN1NNTUxrc0RoWHRYY2xVMkdhSEZwVy10U0lpSHUyTGFyYnl4b1hhNFlhcFVkTE5rYmgyMEwzVVdTd3hMTHdreFBMMFlVWG5JWi1tV1FaN1JYaEJ5OEFDb0RRMXBkcW13?oc=5",
-      "date": "2026-12-09T22:48:04.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 для ПК, по слухам, появится на The Game Awards",
-      "outlet": "TheGamer",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjT3BqMS1PeGdwSFd0eXJUbHhiWEtrR09valVRdGM2Z05LMHZLN3VyWE5YSUpvZUFXRDRQS2pUaTBNYUI5WGVKc1FWMVEzNXRCQl9WSGR1cjFZdGFiTDZrM2dqN2NNQU5HaTVCcmhldklrTTFk?oc=5",
-      "date": "2026-12-09T20:21:56.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Сообщается, что GTA 6 Online не выйдет как минимум до лета 2027 года",
-      "outlet": "Insider Gaming",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZk56bWhLWW9xSjRYNEpyZE5UM2hXMnRXTE81RDVqekt5Tm9zUUlZZkh3MlNNU2ZXZVFQUTVGMnFmaEJyOTlyNER1OUQ0S2g4VzJ5WXptSVdkUEdnY0xWTTBleGg1OVNjM3E1SnNsbFU2QlFUYU5xbzNyRFEzc2JYQXMxcnhtWmpJOTQ3VGdxMjVBbGxOMEE?oc=5",
-      "date": "2026-12-09T20:17:18.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Сообщается, что GTA 6 Online все еще находится в разработке и выйдет не раньше лета 2027 года.",
-      "outlet": "Dexerto",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOTNWWEpYVWVXM2xXR3QzaDhtMTI1cTNheE1sbzlsSl9kSFFZQlAtZFoxaWZ2NXBOcXM5UDZTc0JjNU9CZlp1Z09IS0NtaC1HeFowTmNjMTBQcDdOZmtyejJ1b2JIdFAzMXh2ZXoxeFcwY3ZweWt6Rno4SmQ0R1N2bktvd09sSW9qM2xSN1pSRFQ2aDNmaENmTzA3cHExaFpmNG5hVVRfSmU0TG9NVUVEMzFPWm44WEVUQnBKdTk0bmljQQ?oc=5",
-      "date": "2026-12-09T20:14:41.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Online может оказаться дальше, чем ожидали фанаты, говорится в новом отчете",
-      "outlet": "Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN0xrODZaZmVHYXIyQjE3cE9YZWRoRFlpeGpaUDRDQ3BIXzFSZHBEZERydDItcXQ2Smd5RVhwN3NsUGdhVDlIT2k4QUZET0xKNzRtREViR1FfdXI4TjV0UjJMSVE4REFHZ0VQYUg0and3b2xrOEFheVpBa0pNUk51cmVpelNYOTRCaGRVLThrSFdDd0tZWEhabGVTYzF0Z0pkTmNETzU1RGhzZGN4ZUU5VXNCOHgydC1ENlE?oc=5",
-      "date": "2026-12-09T20:00:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GeForce RTX 5070 обеспечивала скорость до 178 кадров в секунду в GTA 6 на ПК с включенной частотой кадров DLSS 4.5.",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDR3LUljdkpLcnFpaUJYdzVyQmtXdEpuUlhWTzI0RWdMSVhmSWhtNXh1SzBDYmI0bWpuTklzNkdSZTFIYUU2MWpxNGJHcGNIM1J3WEhMY1RHZFZUSWdfUzVXQm5ZdkxSaDZzdUw4VTU0a1kwdEZlWjQ2akQ5ZlYyeGlxZjBOMURsOTB5WllJTzYzd1dEaW0xeWV2U3hCZGxCSDVzZWlNQzhzNWxNQ0tJVA?oc=5",
-      "date": "2026-12-09T19:12:13.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Слухи о выпуске GTA 6 на ПК резко возросли после появления объявлений Rockstar Steam в преддверии The Game Awards",
-      "outlet": "Player.One on MSN",
-      "link": "https://www.msn.com/en-us/gaming/rockstar-games/gta-6-pc-release-rumors-surge-after-rockstar-steam-listings-appear-ahead-of-the-game-awards/ar-AA2jeB7j",
-      "date": "2026-12-09T18:33:16.000Z",
-      "via": "Bing News"
-    },
-    {
-      "title": "Списки GTA 6 в Steam выглядят старыми, а не новыми, говорится в отчетах перед наградами игры",
-      "outlet": "Around Prague",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaEhXbnhITlVCNExFQVA0MkxlWVF2YXE0ZnZjc0JUcGVac29VZThoaVEyZ3QtMFlja1YwNUVJRGhaTHcwQ3BTdldUdXlKcVZiblRzYTFXb01aQ1JyeFVRNWZMX2R0cVFzQVRzMDZsM3F1VmxmMzJZRElmbm9pQm96azNTajhqS2NfcEpiVHlSM1R3eEhveUpMcjNabk1VOGVTNU5IWWtWTDRlTWlZeXhzbkFCRQ?oc=5",
-      "date": "2026-12-09T17:54:07.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Неофициальный порт GTA 6 для ПК переносит игру на портативные консоли в преддверии официального релиза",
-      "outlet": "Business Today on MSN",
-      "link": "https://www.msn.com/en-in/money/topstories/gta-6-unofficial-pc-port-brings-the-game-to-handheld-consoles-ahead-of-official-release/ar-AA2jevrb",
-      "date": "2026-12-09T17:45:04.000Z",
-      "via": "Bing News"
-    },
-    {
-      "title": "Анонс GTA 6 на ПК может стать ближе, поскольку обновления Rockstar в Steam вызывают спекуляции",
-      "outlet": "TalkEsport",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ka0RrbmpxU0djazBudzNIbktzNW16YUx3ZGpIb2poTEdfdmhiN1hrTGRNSEIzRTNGTklKUDBQZDR6RkVrbGJtU3lMTmpucU5Tb3ozbzVVbkpsTVZGTG40MjZQZEFnSW1SU3cxQ05BdkxYakMyUndFc05mTQ?oc=5",
-      "date": "2026-12-09T15:20:24.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Заполнители списков GTA 6 Studio в Steam вселяют надежду на скорый релиз ПК – слухи",
-      "outlet": "GamingBolt",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGJMMHJDcnlLQnlwRHpIb1Rsa0YxVVFuNGRhZXg4VXRMZ25sOXBLa0Jjak9hcF9udGR6SUlDSTdkb0lEMXRobXRQMHNyNDRzZlV5eDhIZ0JMcm1wSjJ1NE44OXlUWl9yeExJRFFGX2x3LURTNnR1cUQxLTBmblc4aTJ3MldacFBzb25POE5iNUV6elZnRE56ZndDZUNKVHBLY0doQ1hVN2VZVW00cjhj?oc=5",
-      "date": "2026-12-09T14:30:31.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Будет ли анонс GTA 6 на ПК? Что мы знаем о активности Rockstar в Steam",
-      "outlet": "Around Prague",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGZ0VmV2UkdMZEpwNGEtU05VdEtvMFZneHMxU3FtTTRiY19HRnBwNnNtdzZHTmhGSXhrbkFMdk9vRVVtRXE2TzJDVzNoQmo1Y3ZnaXp4RkhOU3Rra0ZiekdzM01QbE5xZ09jbFBXZG1LYmJuVFBFTFB4QWNaZFprRUk4cTN2VWRsdnNsQWFwMFkxMzAza1hIMXIyYnpDWTJRampnOEJXU3dxNVZkaWxsRzRoWEtJZw?oc=5",
-      "date": "2026-12-09T13:56:15.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Таинственные обновления Rockstar в Steam вызвали слухи о GTA VI для ПК и ремастере GTA IV",
-      "outlet": "RockstarINTEL",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnJqWnJ3Wl8tYXR1SjdUbWpyYXN5NXNGakk0YjdIVnZlWTd6SkYxbWM3S3lndjRhSm82WWx1Yk5ka0lWWDFkZ3JOMXRaeWpuMFMxeFZMRWh2Q3EyYXlsTkdFWXVNRjBxWVMzVXpSUTJ4TkFzRmtuVDJNTnJKZExGdzA4c01fUGZuQzFST244Z2QtT3JxYW41YklYV05PU0Zw?oc=5",
-      "date": "2026-12-09T13:47:55.000Z",
-      "via": "Google News"
-    },
-    {
       "title": "Cyberleek Leaks: Кастомизация Люсии и плотность NPC GTA 6",
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYU91VnJldnVFcV9OZ1p6NHNoM3FJZFFJbGpWWnVoUmEtM3h3ellYa0xnZ2Y0UDA2R2JkU0N6YW9LVXpiNGxRMWNrMFNUUGcyaDFyWWo0MkdxTEtaOTc3bTBUWUNOTjVILUxZSmZIdEd0eVZ3cWJXVnlHYTA5aTRicDNkNmVlUQ?oc=5",
-      "date": "2026-12-09T13:43:12.000Z",
+      "date": "2026-12-10T06:47:48.000Z",
       "via": "Google News"
     },
     {
-      "title": "GTA 6 выходит на ТВ раньше ПК: требования и как играть в игру Rockstar на Smart TV",
-      "outlet": "MARCA",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMXF3ZFIwNU02aHhRajhDMEZMQWoyWEl5QjlyMlVlVHR0QXNISVhCbFpWaURSSm5TcGZBUTZQeWhyUVM4TU5wbW5pcTlrUFBROG4zNHZTRTh3QlZIc2wxUEg5RmFVR21wbHVrVnNscjREZ0lnS2dBYzcwa252dWV3U2pfUFNicnd0dXNjeWxTS0dlZGJuM2JPWVdBdnRnaEhVUGR2Qjktam4taVZZWV91NjJCQVpENlFqNDZpVmhWazA2TkdHZnZMRUhPRHBwZzNCalFpR2R3RmVpbHZwbVRBNWpWZE9MUdIB5gFBVV95cUxQZWtGRm5jdTlHRFdheXh4WUx5dWNaVWlZWVk3MHQwUFpTM0xQZmZVVFBhYU9ibFVGeWVRT1NiYWNxRTZjT09FU0otWjBCZ0EtQTVDd2NtMjZ1aDlQMHBnRUVHbjhQN2RJcnJaUFQ5cWN3ZVlEQ1hnZUkyc3ZLZC1tLTMwWHlELWZpWkZCd2kxTy1NaEVRQXRYQnY5aWdhc2JJLXFsNDN1SmNzNUZfVThGT2VNclpONVJQRGo5RlB6WlVrUnpaUC1zcHZaMzU1bWg4YTFIQlVHNWd0U2Y2SERQQzRraUNodw?oc=5",
-      "date": "2026-12-09T13:32:57.000Z",
-      "via": "Google News"
+      "title": "GTA 6 продано 60 миллионов копий за 21 день, говорится в отчете",
+      "outlet": "GameSpot",
+      "link": "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
+      "date": "2026-12-10T06:30:00.000Z",
+      "via": "Bing News"
     },
     {
-      "title": "GTA 6 для ПК станет неизбежным после обновлений Rockstar Steam",
-      "outlet": "Insider Gaming",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aUGQ4dG9FLUVKUXA5Tko5MkJ6MllHQXVEQy1TMldidXNuWnNMN0UxeDFLMFp3Tk1qbXBuYlVPdGhaeUg0aGRyOEJkZkFfWEQ3VWZMckZCUnJwanVwSEhqWjR6aE9reEoxMWVnYkFYZnI1akYtaVJMTVVn?oc=5",
-      "date": "2026-12-09T12:31:08.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Rockstar добавляет тестовые приложения в Steam, что вызывает спекуляции по поводу анонса GTA 6 для ПК",
-      "outlet": "Power Up Gaming",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWHFoemdiTDlFYTd0blRjaGhKWkRsRTE4WmNzTFRBcF9Xb2VRVlFpd04yelEza0dVdThMRlJ0bkR6eVZEejdHZlRNeFpzUW9XemRmQUE0NFcza2EwRzRzcUYtNG5PRV9ESGxoYzFnUGhkVFNyRjItSVFnWXdYRXMycTMyQXhob1daVmdSYzF3?oc=5",
-      "date": "2026-12-09T12:07:30.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Утечка серверных приложений Rockstar намекает на презентацию GTA 6 для ПК или GTA 4 Remastered на The Game Awards 2026 — возможно ли это?",
-      "outlet": "PCQuest",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb1B1d2JpLUFiRVBtMXQtMGNrMlJfT3otamgtbFhWV1FiZFExbmZwSDBfc19VMUkycEt4dVVxNm1QZEE4SkxyTjNseXZXcjFjVEdsNGJzVmVzVXByN3ZfODk0QVB5d1pVMlZ0Mm1waFQ0SG5ueGVDUGstSzRZRlhYOWtOUFdiSDhjb0hyR2pOeXNQcWJ1VzBXRU1BMGx2b2VEY3FrWE4zVlBNeDVqQVhqcjlyRnRvNC11ZElHVFlxZW1EVk5lNzBFc0FkbDVfODc1NG43RmdoOE5LOENWRW13UDVWQnYwd9IB6wFBVV95cUxQd3paZmV6Rjl6Y0hpdmg5TDduSm9hVFB5NzdtMDBzY3BRa0drVGR6ZWNhLTFWSXdKSXRScHpxWVhybGZGTnFQTnhMaG5LSjJ0bHAzSmVreDRzdWZJQkE1UVNONDVmUVRRdDRpNnlxSW9majZ5TFNSWGhWTjIxVkJTblpSZXlFaTdUd2g3NUlpcHFtdVNUdFdSUHdLZ0RlRWxkNjlPMGl4Z3VsOWY3ZTE1LWYwYVllSUcxbThlQmhVNm9SS3dUbHBwLWphVVY0Uk5qY0hIMnhoMDMwSUJrNk5SSUtRRDFiN2NlUUo4?oc=5",
-      "date": "2026-12-09T10:57:15.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Насколько точна вирусная утечка GTA 6 «Naked Lucia»?",
-      "outlet": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RSmkxUWNRNjFhaGxLaDZoTmM2UTFtNEVteWktZ1NPaUFRTkRxU3QzM2JudldaTldqZ2c4QWJ3OHYwSHFRNFNWNENtVmhsSDJiYjJvTmx1eE5pMEs1ZTRGSFowSTNZbEVKVFFoa0xoMVRhd0plek9BZ3lhTTJ5b28?oc=5",
-      "date": "2026-12-09T10:22:51.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Релиз GTA 6 для ПК: неофициальный порт переносит игру на портативные игровые консоли",
-      "outlet": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ2dFaWtILTM2bkhCTkV1UVFXMHhyam8zR0lOZjlJdnBGWWJUZkktUGphUVotSF90aGlkTXl4Wk1xZ05zeWdLZ0RwY3dVS2ZvSGlFTmVKQktpTXNnTGdRS3UxM1pobnhKLXhkSjNVbkdRazBmZ1piYUROZUpfeTE1eFVRbk4yejlLbVJoOHRqSjFoRG9nazk2TVBxdlg1NzBiMFkzMW9FLWEycl82eVJsa3JOdlhQTHMtWjJMUmJaNkQ2cHZxWnpJekhSOXBCdU1tV3p4YdIB2gFBVV95cUxQTTBWSm9LRnFMYXFKTVU1LVRUNjZHUE4tRDlEeEdkT1FaSy1aOEs2V0hzSGUyT2phTFRDQm11dC1ZU1BQTWVPQnhsSjJDM25CNEFzRmpjR2tzQU1nV1VEVlRSU0Joc1VnY3NEZF9QTjdveVVCVzZJdzBFbVZWbXdCT1l6a2U1Nms2bm9Wal92VVNnNl93Wlg1c2FUM3lDS3Q3aHBzb3o3dmtkTGN6bjc4akFSZzJzcUV1ZHY2QjhvcjhuVkVWYldJWXF2dUhQN3RBSHdtRzFGWmdBdw?oc=5",
-      "date": "2026-12-09T10:06:01.000Z",
-      "via": "Google News"
+      "title": "GTA 6 теперь входит в десятку самых продаваемых игр всех времен",
+      "outlet": "GameSpot",
+      "link": "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
+      "date": "2026-12-10T06:30:00.000Z",
+      "via": "Bing News"
     }
   ],
   "dmca": [
